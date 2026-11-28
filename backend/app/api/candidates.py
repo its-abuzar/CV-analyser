@@ -42,6 +42,7 @@ async def create_candidate(file: UploadFile):
     ]
     return result
 
+# GET /candidates - list all candidates
 
 @router.get("/candidates")
 async def list_candidates():

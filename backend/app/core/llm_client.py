@@ -3,9 +3,9 @@ import requests
 
 class LLMClient:
     def __init__(self, api_key: str = None, base_url: str = "http://localhost:20128/v1"):
-        self.api_key = api_key or os.getenv("OMNIROUTE_API_KEY")
+        self.api_key = api_key or os.getenv("LLM_API_KEY")
         if not self.api_key:
-            raise ValueError("OMNIROUTE_API_KEY environment variable not set")
+            raise ValueError("LLM_API_KEY environment variable not set")
         self.base_url = base_url
         self.model = "auto"
         self.timeout = 60
